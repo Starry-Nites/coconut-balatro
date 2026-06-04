@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://d140u4nx40q38"]
 
-[ext_resource type="Script" uid="uid://dvlvx84doy2e4" path="res://shop.gd" id="1_blqjs"]
+[ext_resource type="Script" uid="uid://dvlvx84doy2e4" path="res://scenes/shop.gd" id="1_blqjs"]
 [ext_resource type="Texture2D" uid="uid://blcyr6wakh10m" path="res://icon.svg" id="1_viryw"]
-[ext_resource type="PackedScene" uid="uid://b4v4ob8ubpdoe" path="res://sell_item.tscn" id="2_fgaav"]
+[ext_resource type="PackedScene" uid="uid://b4v4ob8ubpdoe" path="res://scenes/sell_item.tscn" id="2_fgaav"]
 [ext_resource type="Script" uid="uid://b176bkooiqff1" path="res://resource/item_data.gd" id="2_myf4l"]
 [ext_resource type="Resource" uid="uid://cewdddv4exytq" path="res://resource/apfelschorle.tres" id="3_p5a0g"]
 [ext_resource type="Resource" uid="uid://bcvh7ey3n05vb" path="res://resource/cedevita.tres" id="4_xqmyw"]
@@ -37,6 +37,3 @@ offset_top = 69.0
 offset_right = 1061.0
 offset_bottom = 587.0
 theme_override_constants/separation = 190
-
-[node name="SellItem" parent="ItemContainer" unique_id=1716675112 instance=ExtResource("2_fgaav")]
-layout_mode = 2

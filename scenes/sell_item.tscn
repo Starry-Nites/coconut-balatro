@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b4v4ob8ubpdoe"]
 
-[ext_resource type="Texture2D" uid="uid://wcnyeed580yk" path="res://tile_0104.png" id="1_xy1m0"]
-[ext_resource type="Script" uid="uid://chxcwfij5h1a0" path="res://sell_item.gd" id="1_yn2un"]
+[ext_resource type="Texture2D" uid="uid://wcnyeed580yk" path="res://assets/tile_0104.png" id="1_xy1m0"]
+[ext_resource type="Script" uid="uid://chxcwfij5h1a0" path="res://scenes/sell_item.gd" id="1_yn2un"]
 
 [node name="SellItem" type="Control" unique_id=1716675112]
 layout_mode = 3
