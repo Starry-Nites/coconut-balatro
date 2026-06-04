@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://df73xyr3jca7f"]
+
+[ext_resource type="Texture2D" uid="uid://bbimt5lqmsqbp" path="res://tile_0107.png" id="1_2llb8"]
+[ext_resource type="Script" uid="uid://b176bkooiqff1" path="res://resource/item_data.gd" id="1_82jco"]
+
+[resource]
+script = ExtResource("1_82jco")
+name = "Rebujito"
+price = 100
+icon = ExtResource("1_2llb8")
+metadata/_custom_type_script = "uid://b176bkooiqff1"

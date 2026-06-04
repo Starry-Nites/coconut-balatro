@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://b4v4ob8ubpdoe"]
+
+[ext_resource type="Texture2D" uid="uid://wcnyeed580yk" path="res://tile_0104.png" id="1_xy1m0"]
+[ext_resource type="Script" uid="uid://chxcwfij5h1a0" path="res://sell_item.gd" id="1_yn2un"]
+
+[node name="SellItem" type="Control" unique_id=1716675112]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_yn2un")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1161674393]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer" unique_id=2107587865]
+texture_filter = 1
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 2
+texture = ExtResource("1_xy1m0")
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1207489664]
+layout_mode = 2
+text = "es pelek"
+horizontal_alignment = 1
+
+[node name="Price" type="Label" parent="VBoxContainer" unique_id=1606757558]
+layout_mode = 2
+text = "100"
+horizontal_alignment = 1
