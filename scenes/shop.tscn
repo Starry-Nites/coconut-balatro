@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://d140u4nx40q38"]
+
+[ext_resource type="Script" uid="uid://dvlvx84doy2e4" path="res://scenes/shop.gd" id="1_blqjs"]
+[ext_resource type="Texture2D" uid="uid://blcyr6wakh10m" path="res://icon.svg" id="1_viryw"]
+[ext_resource type="PackedScene" uid="uid://b4v4ob8ubpdoe" path="res://scenes/sell_item.tscn" id="2_fgaav"]
+[ext_resource type="Script" uid="uid://b176bkooiqff1" path="res://resource/item_data.gd" id="2_myf4l"]
+[ext_resource type="Resource" uid="uid://cewdddv4exytq" path="res://resource/apfelschorle.tres" id="3_p5a0g"]
+[ext_resource type="Resource" uid="uid://bcvh7ey3n05vb" path="res://resource/cedevita.tres" id="4_xqmyw"]
+[ext_resource type="Resource" uid="uid://bhw2it6f3bko6" path="res://resource/pina_colada.tres" id="5_sw5c6"]
+[ext_resource type="Resource" uid="uid://df73xyr3jca7f" path="res://resource/rebujito.tres" id="6_msgp6"]
+
+[node name="Shop" type="Control" unique_id=1590734357 node_paths=PackedStringArray("item_container")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_blqjs")
+shop_inventory = Array[ExtResource("2_myf4l")]([ExtResource("3_p5a0g"), ExtResource("4_xqmyw"), ExtResource("5_sw5c6"), ExtResource("6_msgp6")])
+sell_item = ExtResource("2_fgaav")
+item_container = NodePath("ItemContainer")
+
+[node name="ShopBG" type="TextureRect" parent="." unique_id=142250943]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_viryw")
+
+[node name="ItemContainer" type="HBoxContainer" parent="." unique_id=1122295827]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 69.0
+offset_right = 1061.0
+offset_bottom = 587.0
+theme_override_constants/separation = 190
