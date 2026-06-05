@@ -5,13 +5,11 @@ class_name SellItem
 @onready var name_label: Label = $VBoxContainer/Label
 @onready var price_label: Label = $VBoxContainer/Price
 
-var assigned_item: ItemData
 var hovering: bool = false
 # temporary solution for sprite scaling
 const SCALE_FACTOR: float = 10.0
 
 func setup_slot(item_data: ItemData) -> void:
-	assigned_item = item_data
 	name_label.text = item_data.name
 	print(item_data.name)
 	price_label.text = str(item_data.price)

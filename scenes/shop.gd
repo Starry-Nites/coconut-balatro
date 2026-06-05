@@ -15,11 +15,6 @@ func display_shop_items(items: Array[ItemData]) -> void:
 		child.queue_free()
 
 	for item in items:
-		# 1. Create a new instance of the slot UI button
 		var new_slot = sell_item.instantiate() as SellItem
-
-		# 2. Add it to the GridContainer so it appears on screen
 		item_container.add_child(new_slot)
-
-		# 3. CALL SETUP SLOT HERE! Pass the specific item resource into it.
 		new_slot.setup_slot(item)
