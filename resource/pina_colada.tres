@@ -1,11 +1,13 @@
-[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bhw2it6f3bko6"]
+[gd_resource type="Resource" script_class="MultiplierItem" format=3 uid="uid://bhw2it6f3bko6"]
 
 [ext_resource type="Texture2D" uid="uid://t3y0y30g4xvv" path="res://assets/tile_0130.png" id="1_0stcs"]
-[ext_resource type="Script" uid="uid://b176bkooiqff1" path="res://resource/item_data.gd" id="1_ka4ih"]
+[ext_resource type="Script" uid="uid://lvx2b5il03h4" path="res://resource/multiplier_item.gd" id="1_script"]
 
 [resource]
-script = ExtResource("1_ka4ih")
+script = ExtResource("1_script")
+multiplier = 1.5
 name = "Pina Colada"
 price = 300
 icon = ExtResource("1_0stcs")
+description = "x1.5 score multiplier"
 metadata/_custom_type_script = "uid://b176bkooiqff1"
